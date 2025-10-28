@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LR2_OP/LR2_OP.vcxproj" Id="c549f250-affa-4d8b-9858-39891cdd0f95" />
+  <Project Path="LR2_OP_Task2/LR2_OP_Task2.vcxproj" Id="2900b2c0-5c47-483d-baa6-b150d8a18404" />
+  <Project Path="LR2_OP_Task3/LR2_OP_Task3.vcxproj" Id="e735a32a-5700-483f-a92b-6c31299e28b7" />
+  <Project Path="LR2_OP_Task4/LR2_OP_Task4.vcxproj" Id="2b60b053-2923-4770-a10b-7f4c08e006f4" />
+</Solution>
